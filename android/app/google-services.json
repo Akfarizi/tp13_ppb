@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "725064647406",
+    "project_id": "tp13-21dce",
+    "storage_bucket": "tp13-21dce.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:725064647406:android:98c5ce81ded5c6138a69ff",
+        "android_client_info": {
+          "package_name": "com.example.tp13"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDOgUu-aH7ZgBso0ipB_MCZajVbz9EOad8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
